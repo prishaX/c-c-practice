@@ -214,7 +214,7 @@ int main (){
  cout << t2.subject << endl;
  cout << t2.getsalary() << endl;
  
- Teacher t4 = Teacher("prisha", "coe", "engineering", 5000000); //explicit call of parameterized function
+ Teacher t4("prisha", "coe", "engineering", 5000000); //explicit call of parameterized function
  cout << t4.name << endl;
  cout << t4.dept << endl;                          
  cout << t4.subject << endl;

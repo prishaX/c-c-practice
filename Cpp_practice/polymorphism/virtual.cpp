@@ -49,6 +49,16 @@ public:
     }
 };
 
+
+class A {
+    void funA () { cout <<"A";}
+ };
+class B : public A {
+    public : 
+    void funA () { cout <<"B";}
+ };
+
+
 int main() {
     Animal* obj = new Dog;
 
@@ -56,5 +66,14 @@ int main() {
 
     delete obj;
 
+    B b ;
+    b . funA () ;
+    cout<<sizeof( B );
+    /* 
+    since funA in A is private so b.funA calls b ka funa 
+    but even if it was public it would call B ka funA as name hiding 
+    but if in main it was A* a=new B 
+    then it would call funA of A if not virtual 
+    */
     return 0;
 }
