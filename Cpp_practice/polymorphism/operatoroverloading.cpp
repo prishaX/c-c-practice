@@ -23,11 +23,15 @@ class Distance{
       /*
       if i do -d1; in main... its equivalent to d1.operator-(); and it changes the original d1 values.
       but if the code was Distance operator-() { feet = -feet;  inches = -inches; return Distance(feet, inches); }
-      then d1 gets modified orinally but it also returns another object with minus of d1(even though d1 became -d1 when the function was called but it still returns an object w same values of -d1)
+      then d1 gets modified orinally but it also returns another object with minus of d1(even though d1 became 
+      -d1 when the function was called but it still returns an object w same values of -d1)
       but since in main it was js -d1 theres no place for that returned object to get stored so its discarded. 
-      if the return type is Distance& and not Distance (while its return *this) then reference of the current object is returned and if in main its Distance& d3=d1+d2; then d3 becomes a reference of d1
+
+      if the return type is Distance& and not Distance (while its return *this) then reference of the current object is 
+      returned and if in main its Distance& d3=d1+d2; then d3 becomes a reference of d1
       but if in main its Distance d3=d1+d2 then d3 is js a copy of d1.
       */ 
+     
         Distance operator+(Distance d){
             this->feet=this->feet + d.feet; 
             this->inches=this->inches + d.inches;
