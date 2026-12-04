@@ -31,7 +31,7 @@ class Distance{
       returned and if in main its Distance& d3=d1+d2; then d3 becomes a reference of d1
       but if in main its Distance d3=d1+d2 then d3 is js a copy of d1.
       */ 
-     
+
         Distance operator+(Distance d){
             this->feet=this->feet + d.feet; 
             this->inches=this->inches + d.inches;
